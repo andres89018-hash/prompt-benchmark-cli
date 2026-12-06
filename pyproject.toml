@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "prompt-benchmark-cli"
+version = "0.1.0"
+description = "Offline CLI that audits, scores (0-100), and diffs prompts for humans and AI agents across 6 quality dimensions."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.9"
+authors = [{ name = "Andrés Valero" }]
+keywords = ["PROMPT", "llm", "agents", "benchmark", "cli", "audit"]
+dependencies = []
+
+[project.scripts]
+pbench = "pbench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
